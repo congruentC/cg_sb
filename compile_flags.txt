@@ -1,0 +1,5 @@
+-std=c11
+-I/usr/include
+-I/usr/lib/llvm-18/lib/clang/18/include
+-I/home/christian/libs
+-DCGSB_IMPLEMENTATION
